@@ -35,5 +35,16 @@ L'application communique avec un serveur local (ex: WAMP, XAMPP).
 3.  S'assurer que le serveur local est configuré avec les fichiers PHP requis.
 4.  Lancer l'application sur un émulateur ou un appareil physique.
 
-## Auteur
-Natsu
+
+
+https://github.com/user-attachments/assets/af7bb2ba-7389-43bf-967a-6494a7fa2a2f
+<img width="656" height="376" alt="1" src="https://github.com/user-attachments/assets/67b118e1-c86b-4148-896b-706c749da2f8" />
+
+
+
+
+
+
+
+
+
